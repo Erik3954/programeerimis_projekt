@@ -26,7 +26,7 @@ def jargmine_kusimus():
     tagasiside_label.config(text="")
 
     # Valime andmetest juhusliku riigi
-    praegune_riik = riikide_koodid[randint(0, len(riikide_koodid))]
+    praegune_riik = riikide_koodid[randint(0, len(riikide_koodid)-1)]
     riigi_nimi = praegune_riik["name"]
     riigi_luhend = praegune_riik["code"]
 
@@ -76,7 +76,7 @@ def kontrolli_vastust(event=None):
     else:
         # Vale vastus
         valed_katsed += 1
-
+      
         if valed_katsed >= 5:
             # Kui on tehtud 5 valet katset, nullitakse punktid ja antakse õige vastus teada
             punktid = 0
@@ -84,16 +84,27 @@ def kontrolli_vastust(event=None):
             tagasiside_label.config(text=f"5 valet katset! Õige oli: {oige_vastus}", fg="red")
             aken.after(1500, jargmine_kusimus)
         else:
-            # Hoiatame kasutajat järelejäänud katsete arvust
-            jaranud_katseid = 5 - valed_katsed
-            tagasiside_label.config(text=f"Vale vastus! Katseid jäänud: {jaranud_katseid}", fg="orange",)
+            # Hoiatame kasutajat järelejäänud katsete arvust.
+            jaanud_katseid = 5 - valed_katsed
+            tagasiside= f"Vale vastus! Katseid jäänud: {jaanud_katseid}"
+            #Kui kasutaja on kirjutanud 2 vale vastust, anname talle teada riigi pindala.
+            if valed_katsed >= 2:
+                tagasiside += f"\nRiigi pindala on {praegune_riik['area_km2']} km2."
+            #Kui kasutaja on kirjutanud 3 vale vastust, anname talle teada maailmajao, milles riik asetseb.
+            if valed_katsed >= 3:
+                tagasiside += f"\nRiik asetseb {praegune_riik['continent']} maailmajaos"
+            #Kui kasutaja on kirjutanud 4 vale vastust, anname talle teada riigi pealinna.
+            if valed_katsed >= 4:
+                tagasiside+=f"\nRiigi pealinn on {praegune_riik['capital']} "
+
+            tagasiside_label.config(text=tagasiside, fg="orange",)
             kasutaja_vastus.delete(0, tk.END)
 
 
 # --- Akna loomine ja seadistamine ---
 aken = tk.Tk()
 aken.title("Lipu viktoriin")
-aken.geometry("550x550")
+aken.geometry("600x550")
 
 # --- GUI elementide loomine ---
 punktide_max_label = tk.Label(aken, text=f"Parim tulemus: {punktide_max}", font=("Arial", 12, "bold"))
