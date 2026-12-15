@@ -24,6 +24,7 @@ Mäng laseb kasutajal valida, kas ta soovib osaleda külalisena või nimega. Mä
 
 ## Nõuded ja sõltuvused
 Mängu mängimiseks on vaja internetiühendust.
+
 Mängu käivitamiseks on vajalik **Python 3.x** ning järgmised teegid:
 * `Pillow` (piltide töötlemiseks)
 * `requests` (lippude allalaadimiseks veebist)
