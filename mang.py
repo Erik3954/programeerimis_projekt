@@ -71,7 +71,7 @@ regioonid = [
     "Aafrika",
     "Põhja-Ameerika",
     "Lõuna-Ameerika",
-    "Okeaania",
+    "Austraalia ja Okeaania",
 ]
 
 # =========================================================
