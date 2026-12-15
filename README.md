@@ -33,5 +33,5 @@ Samuti peab projektis olema fail `andmed.py`, mis sisaldab riikide andmeid (nime
 ---
 
 ## Allikad:
-Lipupildid: https://flagcdn.com/ 
-Pindala andmed: https://www.worldometers.info/et/geograafia/maailma-suurimad-riigid/ (andmed seisuga 14. detsember 2026)
+*Lipupildid: https://flagcdn.com/ 
+*Pindala andmed: https://www.worldometers.info/et/geograafia/maailma-suurimad-riigid/ (andmed seisuga 14. detsember 2026)
