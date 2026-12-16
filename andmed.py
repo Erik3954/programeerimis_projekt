@@ -57,7 +57,7 @@ riikide_koodid = [
     {"code": "ht", "name": "Haiti", "continent": "Põhja-Ameerika", "area_km2": 27750, "capital": "Port-au-Prince"},
     {"code": "cn", "name": "Hiina", "continent": "Aasia", "area_km2": 9706961, "capital": "Peking"},
     {"code": "es", "name": "Hispaania", "continent": "Euroopa", "area_km2": 505992, "capital": "Madrid"},
-    {"code": "nl", "name": "Holland", "continent": "Euroopa", "area_km2": 41850, "capital": "Amsterdam"},
+    {"code": "nl", "name": "Madalmaad", "continent": "Euroopa", "area_km2": 41850, "capital": "Amsterdam"},
     {"code": "hn", "name": "Honduras", "continent": "Põhja-Ameerika", "area_km2": 112492, "capital": "Tegucigalpa"},
     {"code": "hr", "name": "Horvaatia", "continent": "Euroopa", "area_km2": 56594, "capital": "Zagreb"},
     {"code": "tl", "name": "Ida-Timor", "continent": "Aasia", "area_km2": 14874, "capital": "Dili"},
