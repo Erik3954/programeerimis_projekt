@@ -429,8 +429,6 @@ def jargmine_kusimus(event=None):
             text="Lippu ei õnnestunud laadida.\nKontrolli ühendust.",
         )
 
-    # abistav logi konsooli arendamise või testimise jaoks
-    print(f"Õige vastus: {praegune_riik['name']}")
     hoia_fookus_vastusel()
 
 
